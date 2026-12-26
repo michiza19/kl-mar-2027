@@ -15,13 +15,14 @@
 .daynav{flex-wrap:wrap;overflow:visible}
 @media(max-width:600px){
 .daynav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;overflow:visible;align-items:stretch}
-.daynav .daytab,.daynav .all-days{width:100%;max-width:none;min-width:0;min-height:76px;margin:0;padding:6px;box-sizing:border-box;border-radius:7px}
-.daynav .daytab-head{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-bottom:4px}
-.daynav .daytab-number{font-size:10px;line-height:1.2}
-.daynav .daytab-date{font-size:9px;line-height:1.2;white-space:normal}
-.daynav .daytab-title{font-size:11px;line-height:1.2;white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.daynav .daytab,.daynav .all-days{width:100%;max-width:none;min-width:0;min-height:59px;margin:0;padding:4px;box-sizing:border-box;border-radius:7px}
+.daynav .daytab-head{display:flex;flex-direction:row;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:2px;margin-bottom:4px}
+.daynav .daytab-number{font-size:8px;letter-spacing:0;line-height:1.2;flex:none;white-space:nowrap}
+.daynav .daytab-date{font-size:8px;line-height:1.2;white-space:nowrap;flex:none;text-align:right}
+.daynav .daytab-title{font-size:11px;line-height:1.2;white-space:normal;overflow-wrap:anywhere;display:block;text-align:left;overflow:visible}
 .daynav .all-days{white-space:normal;font-size:11px}
 }
+@media(max-width:360px){main{padding-left:8px;padding-right:8px}.daynav{gap:3px}.daynav .daytab{padding:3px}}
 
 .period-duration{font-size:11px;font-weight:650;margin-top:4px;line-height:1.4;color:inherit;opacity:.88}.expense-summary{margin-top:20px}.expense-summary h3{margin:0 0 12px;font-size:13px;text-transform:uppercase;letter-spacing:.06em}.expense-label{font-size:11px;color:var(--muted);margin-top:10px}.expense-value{font-size:17px;font-weight:650;margin-top:3px}.expense-value+.expense-label{border-top:1px solid var(--line);padding-top:10px}
 
